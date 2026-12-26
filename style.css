@@ -1549,21 +1549,7 @@ textarea {
 
         box-shadow: 0 12px 20px rgba(0,0,0,0.07);
     }
- .hero-container {
-        flex-direction: column;
-        text-align: center;
-        align-items: center;
-    }
 
-    .profile-image {
-        width: 220px;
-        height: 220px;
-        max-width: 100%;
-        object-fit: cover;
-        border-radius: 50%;
-        display: block;
-        margin: 20px auto;
-    }
     /* JavaScript adds this class */
 
     .nav-menu.active {
