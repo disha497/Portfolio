@@ -1788,3 +1788,154 @@ textarea {
     }
 
 }
+
+/* ================= INTERNSHIP PROJECTS ================= */
+
+.internship-projects {
+    background: #f8f8fc;
+}
+
+.internship-info {
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+.internship-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    background: #eeeaff;
+    color: #6c55c7;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.internship-info h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    color: #20203a;
+    margin-bottom: 8px;
+}
+
+.internship-info p {
+    color: #77778b;
+    font-size: 14px;
+}
+
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.internship-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #ededf3;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.internship-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(35, 30, 80, 0.10);
+}
+
+.internship-image {
+    min-height: 210px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.internship-image span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+}
+
+.internship-image i {
+    font-size: 55px;
+    align-self: center;
+    margin: auto;
+    opacity: 0.9;
+}
+
+.internship-image-one {
+    background: linear-gradient(135deg, #302b63, #8d75d8);
+}
+
+.internship-image-two {
+    background: linear-gradient(135deg, #164e63, #53a6b5);
+}
+
+.internship-image-three {
+    background: linear-gradient(135deg, #653a70, #c17bb9);
+}
+
+.internship-details {
+    padding: 25px;
+}
+
+.internship-details h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    color: #20203a;
+    margin-bottom: 12px;
+}
+
+.internship-details p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #77778b;
+    margin-bottom: 18px;
+}
+
+.internship-details .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.internship-details .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.internship-details .project-links a {
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 992px) {
+    .internship-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .internship-info h3 {
+        font-size: 21px;
+    }
+
+    .internship-details {
+        padding: 20px;
+    }
+}
+
